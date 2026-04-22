@@ -203,10 +203,7 @@ This project is licensed under the **MIT License**.
 
 ---
 
-## 🙌 Author
 
-Built by **Ibrahim Kaleel**\
-Software Engineer | AI & Data Science Enthusiast
 
 ---
 
